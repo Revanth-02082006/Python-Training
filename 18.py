@@ -1,0 +1,3 @@
+List=[1, 2, 3, 4, 5]
+reverse=[]
+print(List[::-1])
